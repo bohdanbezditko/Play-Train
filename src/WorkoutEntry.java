@@ -9,4 +9,7 @@ public class WorkoutEntry {
         this.sets = sets;
         this.repetitions = repetitions;
     }
+public int getTotalRepetitions() {
+    return sets * repetitions;
+}
 }
