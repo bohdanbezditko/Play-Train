@@ -22,9 +22,9 @@ progress monitoring and gamification.
 
 ## Branching strategy
 
-- main — stable version
-- feature/<task-name> — new functionality
-- bugfix/issue-<number> — defect fixes
+- main - stable version
+- feature/<task-name> - new functionality
+- bugfix/issue-<number> - defect fixes
 
 Changes are merged into main via Pull Requests
 after Code Review.
