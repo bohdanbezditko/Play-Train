@@ -9,4 +9,7 @@ public class ExperienceSystem {
         xp += amount;
     }
 }
+    public int getLevel() {
+    return xp / 100 + 1;
+}
 }
