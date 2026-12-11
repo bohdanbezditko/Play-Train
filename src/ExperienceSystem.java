@@ -4,4 +4,9 @@ public class ExperienceSystem {
     public int getXp() {
         return xp;
     }
+    public void addXp(int amount) {
+    if (amount > 0) {
+        xp += amount;
+    }
+}
 }
