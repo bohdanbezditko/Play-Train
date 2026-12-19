@@ -12,3 +12,4 @@
 
 \- Check integer overflow boundary cases.
 
+- Validate experience level calculation.
